@@ -15,8 +15,6 @@ frameworks.
   ([`./examples/astro`](./examples/astro))
 - [Bun example](https://github.com/arcjet/example-bun)
   ([`./examples/bun`](./examples/bun))
-- [Deno example](https://github.com/arcjet/example-deno)
-  ([`./examples/deno`](./examples/deno))
 - [Express.js example](https://github.com/arcjet/example-expressjs)
   ([`./examples/expressjs`](./examples/expressjs))
 - [FastAPI example](https://github.com/arcjet/example-fastapi)

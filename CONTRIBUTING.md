@@ -18,7 +18,6 @@ example, publish it to its own repository, and keep dependencies up to date.
    - [Version ranges](#version-ranges)
    - [npm](#npm)
    - [npm overrides](#npm-overrides)
-   - [Deno](#deno)
 8. [Helpful commands](#helpful-commands)
 
 ---
@@ -38,7 +37,7 @@ From **outside** the devcontainer, start all examples in watch mode:
 
 ```sh
 # You'll likely need to populate the relevant .env files first
-docker compose up [example-name]  # e.g. astro, deno, expressjs, etc.
+docker compose up [example-name]  # e.g. astro, expressjs, fastify, etc.
 ```
 
 When using [OrbStack](https://orbstack.dev/), each example will be reachable at:
@@ -221,15 +220,6 @@ When a parent package's range still selects a release with a Socket or
 `npm audit` finding, raise the transitive package with `overrides` in that
 example's `package.json`. See [OVERRIDES.md](./OVERRIDES.md) for the current
 overrides and why they exist.
-
-### Deno
-
-Deno dependencies are currently managed manually. Run:
-
-```sh
-cd examples/deno
-deno update --interactive --latest
-```
 
 ### uv (Python)
 

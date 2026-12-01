@@ -64,7 +64,6 @@ const workspaces = [
     "@arcjet-examples/cloudflare-think-agent",
     path.join(BASE_PATH, "./examples/cloudflare-think-agent"),
   ],
-  ["@arcjet-examples/deno", path.join(BASE_PATH, "./examples/deno")],
   [
     "@arcjet-examples/eve-agent",
     path.join(BASE_PATH, "./examples/eve-agent"),
