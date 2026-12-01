@@ -3,7 +3,6 @@ include:
   - examples/bun/compose.yaml
   - examples/claude-managed-agent/compose.yaml
   - examples/cloudflare-think-agent/compose.yaml
-  - examples/deno/compose.yaml
   - examples/express-newman/compose.yaml
   - examples/expressjs/compose.yaml
   - examples/fastapi/compose.yaml

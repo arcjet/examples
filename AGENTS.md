@@ -42,11 +42,6 @@ Exception: `examples/tanstack-start` declares `@tanstack/react-start` and
 depends on one exact `@tanstack/react-router` release, so the two must be
 updated together to a matching pair.
 
-### deno
-
-Deno dependencies are managed manually. See [CONTRIBUTING.md](CONTRIBUTING.md#deno)
-for the manual process.
-
 ### uv (python)
 
 Python dependencies are managed manually. See [CONTRIBUTING.md](CONTRIBUTING.md#uv-python)

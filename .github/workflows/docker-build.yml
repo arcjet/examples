@@ -23,7 +23,6 @@ jobs:
         example:
           - astro
           - bun
-          - deno
           - express-newman
           - expressjs
           - fastapi
