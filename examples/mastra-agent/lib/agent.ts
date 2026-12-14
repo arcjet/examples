@@ -117,6 +117,9 @@ export const agent = new Agent({
 
 function modelConfig() {
   const id = process.env.MASTRA_MODEL ?? "openai/gpt-4o-mini";
+  if (!isProviderModelId(id)) {
+    throw new Error(`MASTRA_MODEL must be "provider/model", got "${id}"`);
+  }
   const gatewayKey = process.env.AI_GATEWAY_API_KEY;
   if (gatewayKey) {
     return {
@@ -126,6 +129,10 @@ function modelConfig() {
     };
   }
   return id;
+}
+
+function isProviderModelId(id: string): id is `${string}/${string}` {
+  return id.includes("/");
 }
 
 function readOrderId(input: unknown): string | undefined {
