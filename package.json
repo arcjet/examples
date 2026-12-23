@@ -1,7 +1,7 @@
 {
   "devDependencies": {
     "@types/node": "24.13.3",
-    "npm-check-updates": "19.6.6",
+    "npm-check-updates": "23.1.0",
     "simple-git": "4.0.2",
     "typescript": "5.9.3"
   },
